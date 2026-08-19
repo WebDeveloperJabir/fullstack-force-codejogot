@@ -13,8 +13,8 @@ Details :-
 
 **Group Created**: 17/04/2026, around 9:00 - 10:00 pm  
 **WhatsApp Group Created**: 20/04/2026 at 9:07 pm  
-**Actively Started Work**: not decided  
-**Last Date of Project**: not decided
+**Actively Started Work**: After 20/05/2026  
+**Last Date of Project**: After 15/08/2026
 
 Group Members (total 4):-
 
@@ -23,9 +23,33 @@ Group Members (total 4):-
 - **[Md. Parvez](https://github.com/MdParvazMia)** (**Batch**: 8, **Student ID**: WDB08151)
 - **[Md. Akbar](https://github.com/Akbarh1998/Akbarh1998)** (**Batch**: 8, **Student ID**: WDB08184)
 
-We have choosen a dashboard project. This is from Figma. [Click here](https://www.figma.com/community/file/1324762163080748317/dashstack-free-admin-dashboard-ui-kit-admin-dashboard-ui-kit-admin-dashboard) to see.
+Group Leader :- **Jabir Ibne Habib**
+
+Our project is an e-commerce website, which's name is **LookShop**.
+
+To build our new e-commerce platform, we replicated the design and functionality of an existing online store as our strategic blueprint. The existing website's name is **[Dorjibari](http://dorjibari.com.bd/)**.
 
 Our stacks and plans :-
 | Markup | Styling | UI Management | Frontend Logics | Backend |
-| :----: | :-----: | ------------- | --------------- | :-----: |
-| HTML | CSS | | | Laravel |
+| :----: | :-----: | :-----------: | :-------------: | :-----: |
+| HTML | TailwindCSS + CSS | JavaScript | JavaScript | Laravel |
+
+We didn't used TailwindCSS by **_npm_**. We used **Tailwind CSS Standalone CLI**. Download it from here - [https://github.com/tailwindlabs/tailwindcss/releases](https://github.com/tailwindlabs/tailwindcss/releases)  
+The Tailwind CSS Standalone CLI provides a pre-compiled static binary that allows you to compile Tailwind utility classes without installing Node.js or npm, so our project memory stays small and efficient.
+
+### Tailwind CSS Standalone CLI usage
+
+First, download the binary file from the upper link. Then place it exactly inside your main folder. Then make a folder named **dist** and create **output.css** there. Create **input.css** inside the main folder and paste **@import "tailwindcss";** there.  
+Then run this command in terminal:
+`tailwindcss.exe -i input.css -o dist/output.css`  
+Run this command if you want to continuously compile/watch TailwindCSS: `tailwindcss.exe -i input.css -o dist/output.css --watch`
+
+## About Group Members
+
+### Jabir Ibne Habib
+
+### Md. Parvez
+
+### Md. Akbar
+
+### Jibon Roy
